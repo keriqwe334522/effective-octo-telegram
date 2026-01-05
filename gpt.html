@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+  />
+  <title>Виртуальный кубик</title>
+
+  <!-- Telegram Web App SDK -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>🎲 Виртуальный кубик</h1>
+    </header>
+
+    <main class="main">
+      <div id="dice" class="dice" data-value="1">
+        <!-- 9 возможных точек -->
+        <span class="dot d1"></span>
+        <span class="dot d2"></span>
+        <span class="dot d3"></span>
+        <span class="dot d4"></span>
+        <span class="dot d5"></span>
+        <span class="dot d6"></span>
+        <span class="dot d7"></span>
+        <span class="dot d8"></span>
+        <span class="dot d9"></span>
+      </div>
+
+      <div id="result" class="result">Результат: —</div>
+
+      <button id="rollBtn" class="roll-btn">
+        Бросить кубик
+      </button>
+
+      <section class="stats">
+        <div>Всего бросков: <strong id="totalRolls">0</strong></div>
+        <div>Последние 3: <span id="history">—</span></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Telegram Mini App
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
